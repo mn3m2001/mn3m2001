@@ -13,7 +13,7 @@ Focused on turning messy datasets into clean relational pipelines, honest explor
 
 | Project | Domain | Summary &amp; Verified Outcomes | Links |
 |---|---|---|---|
-| **Aoun — Home-Nursing Booking & Admin Platform** | Full-Stack Web | Independent project in active development: Arabic RTL home-nursing booking, scheduling, and administration platform built with Next.js, TypeScript, Tailwind CSS, and Supabase | *Active development* |
+| **Aoun — Home-Nursing Booking & Admin Platform** | Full-Stack Web | Independent project in active development: Arabic RTL home-nursing booking, scheduling, and administration platform built with Next.js, TypeScript, Tailwind CSS, and Supabase | [Live Site](https://aoun.world/) |
 | **Retail Demand & Sales Intelligence** | Data Science & ML | DEPI graduation project: 4-table SQLite DB (`290,850` weekly rows, `$22.66M` revenue), leakage-free lags, `HistGradientBoostingRegressor` (`MAE 12.14`, `-11.3%` vs baseline, `R2 0.907`), 4-tab Streamlit app & 10-slide presentation | [Repo](https://github.com/mn3m2001/retail-sales-intelligence) · [Live App](https://retail-demand-sales-intelligence-platform.streamlit.app/) |
 | **Online Retail Data Cleaning & Analysis** | Data Cleaning & EDA | Cleaned the first `5,000` UCI Online Retail transactions down to `4,921` deduplicated rows (`£101,897.38` net value, `~96%` UK) with 3 analytical charts | [Repo](https://github.com/mn3m2001/onlin-retail-data-cleaning) |
 | **Titanic Survival & EDA Analysis** | Data Cleaning & EDA | End-to-end data cleaning, survival analysis, executed Jupyter notebook, exported visualizations, and detailed Arabic report | [Repo](https://github.com/mn3m2001/titanic-data-analysis) |
@@ -36,4 +36,5 @@ Focused on turning messy datasets into clean relational pipelines, honest explor
 
 - **LinkedIn:** [abdo-el-menem-mohamed](https://www.linkedin.com/in/abdo-el-menem-mohamed-abdo-el-menem-3a85011a1/)
 - **Portfolio:** [abdo-elmenem-portfolio.vercel.app](https://abdo-elmenem-portfolio.vercel.app/)
+- **Aoun Platform:** [aoun.world](https://aoun.world/)
 - **Live DEPI App:** [retail-demand-sales-intelligence-platform.streamlit.app](https://retail-demand-sales-intelligence-platform.streamlit.app/)
