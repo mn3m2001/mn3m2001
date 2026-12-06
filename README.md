@@ -7,7 +7,7 @@
 Final-year **Communications & Telecommunications Engineering** student at Horus University in Egypt (HUE) and **DEPI AI & Data Science** track trainee.  
 Focused on turning messy datasets into clean relational pipelines, honest exploratory analysis, demand forecasts, and interactive web applications.
 
----
+<img src="assets/divider-gold.svg" width="100%" alt="" />
 
 ### Featured Projects
 
@@ -20,7 +20,7 @@ Focused on turning messy datasets into clean relational pipelines, honest explor
 | **Accessories Catalog EDA** | Exploratory Analysis | Structured cleaning and exploratory analysis across `222 × 23` catalog records with `11` charts and documented findings | [Repo](https://github.com/mn3m2001/accessories-analysis) |
 | **Artique Store Showcase** | Full-Stack Web | Independent bilingual (AR/EN) e-commerce storefront built with Next.js, React, TypeScript, Three.js, Tailwind CSS, Supabase, and Vitest (`18` passing tests) | [Repo](https://github.com/mn3m2001/artique-store-showcase-new-version) · [Live Site](https://artique-store.vercel.app) |
 
----
+<img src="assets/divider-gold.svg" width="100%" alt="" />
 
 ### Core Stack
 
@@ -30,7 +30,7 @@ Focused on turning messy datasets into clean relational pipelines, honest explor
 | **Visualization & Apps** | `Streamlit`, `Plotly`, `Matplotlib`, `Seaborn`, `Power BI` |
 | **Engineering & Web** | `Git & GitHub`, `Next.js`, `React`, `TypeScript`, `Tailwind CSS`, `Supabase`, `MATLAB`, `ESP32` |
 
----
+<img src="assets/divider-gold.svg" width="100%" alt="" />
 
 ### Connect
 

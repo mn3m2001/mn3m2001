@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
-  <rect width="1200" height="260" rx="16" fill="#0D1117"/>
-  <rect x="0.5" y="0.5" width="1199" height="259" rx="15.5" stroke="#30363D"/>
-  <rect x="0" y="0" width="1200" height="4" rx="2" fill="#2F81F7"/>
+  <rect width="1200" height="260" rx="16" fill="#0A0A0B"/>
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="15.5" stroke="#3D3214"/>
+  <rect x="0" y="0" width="1200" height="3" rx="1.5" fill="#D4AF37"/>
 
   <!-- Subtle ledger grid on right -->
-  <g stroke="#21262D" stroke-width="1">
+  <g stroke="#1C1917" stroke-width="1">
     <line x1="820" y1="48" x2="1140" y2="48"/>
     <line x1="820" y1="92" x2="1140" y2="92"/>
     <line x1="820" y1="136" x2="1140" y2="136"/>
@@ -12,16 +12,16 @@
     <line x1="820" y1="212" x2="1140" y2="212"/>
   </g>
 
-  <!-- Calm data-series curve -->
-  <path d="M830 186 C875 180, 900 144, 945 148 C990 152, 1020 98, 1065 104 C1095 108, 1118 76, 1136 68" stroke="#2F81F7" stroke-width="3" stroke-linecap="round" fill="none"/>
-  <path d="M830 198 C880 194, 910 172, 955 174 C1000 176, 1030 132, 1075 138 C1102 142, 1122 118, 1136 112" stroke="#30363D" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round" fill="none"/>
-  <circle cx="945" cy="148" r="5" fill="#0D1117" stroke="#2F81F7" stroke-width="2.5"/>
-  <circle cx="1065" cy="104" r="5" fill="#0D1117" stroke="#2F81F7" stroke-width="2.5"/>
-  <circle cx="1136" cy="68" r="5.5" fill="#2F81F7"/>
+  <!-- Calm gold data-series curve -->
+  <path d="M830 186 C875 180, 900 144, 945 148 C990 152, 1020 98, 1065 104 C1095 108, 1118 76, 1136 68" stroke="#D4AF37" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M830 198 C880 194, 910 172, 955 174 C1000 176, 1030 132, 1075 138 C1102 142, 1122 118, 1136 112" stroke="#3F3F46" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round" fill="none"/>
+  <circle cx="945" cy="148" r="5" fill="#0A0A0B" stroke="#D4AF37" stroke-width="2.5"/>
+  <circle cx="1065" cy="104" r="5" fill="#0A0A0B" stroke="#D4AF37" stroke-width="2.5"/>
+  <circle cx="1136" cy="68" r="5.5" fill="#D4AF37"/>
 
   <!-- Typography -->
-  <text x="56" y="88" fill="#E6EDF3" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="-0.02em">Abdelmonem</text>
-  <text x="304" y="88" fill="#8B949E" font-family="Consolas, SFMono-Regular, monospace" font-size="18" font-weight="500">@mn3m2001</text>
-  <text x="56" y="132" fill="#2F81F7" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="21" font-weight="600">Data Analyst &amp; Aspiring Data Scientist</text>
-  <text x="56" y="182" fill="#8B949E" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="15.5" font-weight="400">DEPI AI &amp; Data Science  ·  Communications &amp; Telecom Engineering (HUE)  ·  New Damietta, Egypt</text>
+  <text x="56" y="88" fill="#F8F5EE" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="-0.02em">Abdelmonem</text>
+  <text x="304" y="88" fill="#A1A1AA" font-family="Consolas, SFMono-Regular, monospace" font-size="18" font-weight="500">@mn3m2001</text>
+  <text x="56" y="132" fill="#D4AF37" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="21" font-weight="600">Data Analyst &amp; Aspiring Data Scientist</text>
+  <text x="56" y="182" fill="#A1A1AA" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="15.5" font-weight="400">DEPI AI &amp; Data Science  ·  Communications &amp; Telecom Engineering (HUE)  ·  New Damietta, Egypt</text>
 </svg>
